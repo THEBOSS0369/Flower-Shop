@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Lato } from "next/font/google";
+import { Playfair_Display, DM_Sans } from "next/font/google"; // Changed Lato to DM Sans
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -7,10 +7,10 @@ const playfair = Playfair_Display({
   subsets: ["latin"],
 });
 
-const lato = Lato({
-  variable: "--font-lato",
-  weight: ["400", "700"],
+const dmSans = DM_Sans({ // Changed variable name
+  variable: "--font-dm-sans", // Changed variable string
   subsets: ["latin"],
+  weight: ["400", "500", "700"],
 });
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${playfair.variable} ${lato.variable} antialiased font-sans`}
+        className={`${playfair.variable} ${dmSans.variable} antialiased font-sans`} // usage
       >
         {children}
       </body>
