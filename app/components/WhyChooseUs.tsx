@@ -1,31 +1,35 @@
 import Image from "next/image";
+import { ArrowRight } from "lucide-react";
 
 export default function WhyChooseUs() {
   return (
-    <section className="py-20 px-4 md:px-12 bg-white flex flex-col-reverse md:flex-row items-center gap-12">
-       {/* Text Side */}
-       <div className="flex-1 space-y-6 text-center md:text-left">
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-gray-800 leading-tight">
-            Why Choose For Your Flowers?
-          </h2>
-          <p className="text-gray-500 leading-relaxed">
-            From easy ordering to reliable delivery, we make sending flowers a seamless experience. 
-            Our customer satisfaction is our top priority, and we go the extra mile to make every occasion special.
-          </p>
-          <button className="px-8 py-3 bg-white border border-gray-300 text-black rounded-none hover:bg-gray-50 transition font-medium">
-              Read More
-          </button>
-       </div>
-
-       {/* Image Side */}
-       <div className="flex-1 relative h-[400px] w-full max-w-md mx-auto">
-         <Image 
-            src="https://images.unsplash.com/photo-1563241527-3004b7be0fee?auto=format&fit=crop&q=80&w=800"
-            alt="Bouquet of Tulips"
-            fill
-            className="object-cover rounded-3xl z-10"
-         />
-          <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-pink-100 rounded-full -z-0"></div>
+    <section className="py-20 px-8 md:px-24 lg:px-32 bg-white">
+       <div className="flex flex-col-reverse md:flex-row items-center gap-16 md:gap-24">
+          
+          {/* Text Side - Left */}
+          <div className="flex-1 space-y-6 text-center md:text-left">
+             <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-[1.15]">
+               Why Choose Us For Your Flowers?
+             </h2>
+             <p className="text-gray-500 leading-relaxed text-lg">
+               Lorem ipsum dolor sit amet consectetur. Fringilla augue aenean sem sed. Cursus aenean scelerisque felis turpis lectus habitant sed placerat orci. Nam nibh purus id ultrices. Gravida arcu orci amet ut quisque tincidunt.
+             </p>
+             <a href="#" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
+               Learn More <ArrowRight className="w-4 h-4" />
+             </a>
+          </div>
+ 
+          {/* Image Side - Right */}
+          <div className="flex-1 relative w-full flex justify-center md:justify-start">
+              <div className="relative w-[80%] aspect-square">
+                <Image 
+                   src="/Choose_Flower.png" 
+                   alt="Bouquet of pink flowers"
+                   fill
+                   className="object-contain" // Using object-contain to match the isolated look
+                />
+              </div>
+          </div>
        </div>
     </section>
   );

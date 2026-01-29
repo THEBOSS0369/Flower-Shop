@@ -7,7 +7,6 @@ import QualityFeature from "./components/QualityFeature";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Testimonials from "./components/Testimonials";
 import Gallery from "./components/Gallery";
-import BlogSection from "./components/BlogSection";
 import Footer from "./components/Footer";
 
 export default function Home() {
@@ -22,7 +21,6 @@ export default function Home() {
       <WhyChooseUs />
       <Testimonials />
       <Gallery />
-      <BlogSection />
       <Footer />
     </main>
   );
