@@ -11,9 +11,11 @@ export default function WhyChooseUs() {
              <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-[1.15]">
                Why Choose Us For Your Flowers?
              </h2>
-             <p className="text-gray-500 leading-relaxed text-lg">
-               Lorem ipsum dolor sit amet consectetur. Fringilla augue aenean sem sed. Cursus aenean scelerisque felis turpis lectus habitant sed placerat orci. Nam nibh purus id ultrices. Gravida arcu orci amet ut quisque tincidunt.
-             </p>
+             <p className="text-gray-500 leading-relaxed mb-8">
+            We source our flowers directly from sustainable farms to ensure every petal is perfect. 
+            Our expert florists handcraft each bouquet with passion and precision, guaranteeing 
+            that your gesture of love arrives fresh and beautiful, every single time.
+          </p>
              <a href="#" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
                Learn More <ArrowRight className="w-4 h-4" />
              </a>

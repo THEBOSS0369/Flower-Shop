@@ -14,8 +14,8 @@ export default function Gallery() {
         <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-4">
           Moments In Bloom, Flower Gallery
         </h2>
-        <p className="text-gray-500 max-w-2xl mx-auto text-lg leading-relaxed">
-          Lorem ipsum dolor sit amet consectetur. Fringilla augue aenean sem sed. Cursus aenean scelerisque felis turpis lectus habitant sed placerat orci.
+        <p className="text-gray-500 max-w-2xl mx-auto mb-10">
+            A glimpse into the joy we deliver. From weddings to everyday surprises, see how our flowers bring spaces to life.
         </p>
       </div>
 

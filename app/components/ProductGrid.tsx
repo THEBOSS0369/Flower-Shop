@@ -19,7 +19,7 @@ export default function ProductGrid() {
             Browse By Bouquet Type
         </h2>
         <p className="text-gray-500 max-w-2xl mx-auto leading-relaxed">
-            Lorem ipsum dolor sit amet consectetur. Fringilla augue aenean sem sed. Cursus aenean scelerisque felis turpis lectus habitant sed placerat orci.
+            Explore our most popular arrangements, loved by customers for their vibrant colors and lasting freshness. perfect for any occasion.
         </p>
       </div>
 

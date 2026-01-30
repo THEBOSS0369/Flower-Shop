@@ -21,8 +21,8 @@ export default function Hero() {
                     </div>
                     
                     <p className="text-gray-500 max-w-md leading-relaxed text-lg mt-4">
-                        Lorem ipsum dolor sit amet consectetur. Fringilla augue aenean sem sed. 
-                        Cursus aenean scelerisque felis turpis lectus habitant sed placerat orci.
+                        Discover the freshest blooms, handpicked to brighten your day. 
+                        From romantic roses to vibrant lilies, we craft arrangements that speak from the heart.
                     </p>
                     
                     <div className="flex gap-4 mt-8">

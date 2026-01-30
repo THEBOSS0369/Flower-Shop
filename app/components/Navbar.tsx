@@ -13,11 +13,11 @@ export default function Navbar() {
 
       {/* Navigation Links */}
       <div className="hidden md:flex items-center gap-8 font-sans text-sm font-medium text-gray-600">
-        <Link href="#" className="text-primary font-bold">Home</Link>
-        <Link href="#" className="hover:text-primary transition">Shop</Link>
-        <Link href="#" className="hover:text-primary transition">About</Link>
-        <Link href="#" className="hover:text-primary transition">Blog</Link>
-        <Link href="#" className="hover:text-primary transition">Contact</Link>
+        <Link href="/" className="hover:text-primary transition">Home</Link>
+        <Link href="/shop" className="hover:text-primary transition">Shop</Link>
+        <Link href="/about" className="hover:text-primary transition">About</Link>
+        {/* <Link href="#" className="hover:text-primary transition">Blog</Link> */}
+        <Link href="/contact" className="hover:text-primary transition">Contact</Link>
       </div>
 
       {/* Action Icons */}

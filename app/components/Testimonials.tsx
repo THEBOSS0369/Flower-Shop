@@ -5,23 +5,23 @@ const testimonials = [
   {
     id: 1,
     name: "Brooklyn Simmons",
-    role: "McDonald's",
+    role: "Event Planner",
     image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra."
+    text: "Absolutely stunning arrangements! I use them for all my corporate events and the quality is consistently top-notch. The flowers last for over a week, which is unheard of."
   },
   {
     id: 2,
     name: "Leslie Alexander",
-    role: "Louis Vuitton",
+    role: "Interior Designer",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra."
+    text: "The 'Pink Romance' bouquet completely transformed my dining room. The colors are so vibrant and the scent filled the entire house. Highly recommended!"
   },
   {
     id: 3,
     name: "Ronald Richards",
-    role: "Bank of America",
+    role: "Happy Customer",
     image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra."
+    text: "Ordered a last-minute gift for my wife and they delivered on the same day! She was in tears of joy. Excellent service and beautiful packaging."
   }
 ];
 
@@ -33,8 +33,8 @@ export default function Testimonials() {
         <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-4">
           Customer Testimonials
         </h2>
-        <p className="text-gray-500 max-w-2xl mx-auto text-lg leading-relaxed">
-           Lorem ipsum dolor sit amet consectetur. Fringilla augue aenean sem sed. Cursus aenean scelerisque felis turpis lectus habitant sed placerat orci.
+        <p className="text-gray-500 leading-relaxed text-lg max-w-2xl mx-auto italic">
+            "I ordered a bouquet for my anniversary and was absolutely blown away. The flowers were incredibly fresh and the arrangement was unlike anything I've seen before. Truly a piece of art!"
         </p>
       </div>
 
