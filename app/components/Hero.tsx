@@ -9,13 +9,13 @@ export default function Hero() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center relative">
                 
                 {/* Text Content */}
-                <div className="flex flex-col gap-6 z-10 relative">
-                    <h3 className="text-2xl md:text-3xl font-serif text-gray-800 tracking-wide">
+                <div className="flex flex-col gap-6 z-10 relative items-center text-center md:items-start md:text-left">
+                    <h3 className="text-xl md:text-3xl font-serif text-gray-800 tracking-wide">
                         Curated Blooms, Crafted Happiness
                     </h3>
                     {/* Main Headline - Massive Size */}
                     <div className="relative">
-                        <h1 className="text-[6rem] md:text-[10rem] font-serif font-bold text-[#793998] leading-[0.8] tracking-tight -ml-1">
+                        <h1 className="text-6xl md:text-[8rem] lg:text-[10rem] font-serif font-bold text-[#793998] leading-[0.9] md:leading-[0.8] tracking-tight md:-ml-1">
                             Flowers
                         </h1>
                     </div>
@@ -25,19 +25,19 @@ export default function Hero() {
                         From romantic roses to vibrant lilies, we craft arrangements that speak from the heart.
                     </p>
                     
-                    <div className="flex gap-4 mt-8">
-                        <button className="px-10 py-4 bg-black text-white rounded-xl hover:bg-gray-800 transition font-bold uppercase text-sm tracking-wider shadow-lg">
+                    <div className="flex gap-4 mt-8 justify-center md:justify-start">
+                        <button className="px-8 md:px-10 py-3 md:py-4 bg-black text-white rounded-xl hover:bg-gray-800 transition font-bold uppercase text-xs md:text-sm tracking-wider shadow-lg">
                             Order Now
                         </button>
-                        <button className="px-10 py-4 bg-white border-2 border-gray-200 text-black rounded-xl hover:border-black transition font-bold uppercase text-sm tracking-wider">
+                        <button className="px-8 md:px-10 py-3 md:py-4 bg-white border-2 border-gray-200 text-black rounded-xl hover:border-black transition font-bold uppercase text-xs md:text-sm tracking-wider">
                             Learn More
                         </button>
                     </div>
                 </div>
 
                 {/* Hero Image */}
-                <div className="relative h-[500px] md:h-[700px] w-full flex items-center justify-end z-0">
-                    <div className="relative w-full h-full scale-110 translate-x-10">
+                <div className="relative h-[350px] md:h-[700px] w-full flex items-center justify-end z-0">
+                    <div className="relative w-full h-full md:scale-110 md:translate-x-10">
                          <Image 
                             src="/Hero_Flower.png" 
                             alt="Beautiful Purple Flower Bouquet"

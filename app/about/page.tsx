@@ -63,7 +63,7 @@ export default function About() {
                           <div className="w-16 h-16 rounded-full bg-white flex items-center justify-center text-primary shadow-sm">
                               {val.icon}
                           </div>
-                          <h3 className="font-serif text-xl font-bold">{val.title}</h3>
+                          <h3 className="font-serif text-xl font-bold text-gray-900">{val.title}</h3>
                           <p className="text-gray-500 text-sm">{val.desc}</p>
                       </div>
                   ))}
@@ -86,7 +86,7 @@ export default function About() {
                           className="object-cover grayscale group-hover:grayscale-0 transition duration-500"
                       />
                   </div>
-                  <h3 className="font-serif text-2xl font-bold">Sarah Jenkins</h3>
+                  <h3 className="font-serif text-2xl font-bold text-gray-900">Sarah Jenkins</h3>
                   <p className="text-primary uppercase text-xs tracking-wider font-bold">Lead Florist</p>
               </div>
               <div className="group">
@@ -98,7 +98,7 @@ export default function About() {
                           className="object-cover grayscale group-hover:grayscale-0 transition duration-500"
                       />
                   </div>
-                  <h3 className="font-serif text-2xl font-bold">Michael Chen</h3>
+                  <h3 className="font-serif text-2xl font-bold text-gray-900">Michael Chen</h3>
                   <p className="text-primary uppercase text-xs tracking-wider font-bold">Creative Director</p>
               </div>
               <div className="group">
@@ -110,7 +110,7 @@ export default function About() {
                           className="object-cover grayscale group-hover:grayscale-0 transition duration-500"
                       />
                   </div>
-                  <h3 className="font-serif text-2xl font-bold">Jessica Doe</h3>
+                  <h3 className="font-serif text-2xl font-bold text-gray-900">Jessica Doe</h3>
                   <p className="text-primary uppercase text-xs tracking-wider font-bold">Floral Artist</p>
               </div>
           </div>

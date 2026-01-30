@@ -73,32 +73,33 @@ export default function Contact() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div className="space-y-2">
                           <label className="text-sm font-bold text-gray-700">First Name</label>
-                          <input type="text" className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="John" />
+                          <input type="text" className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition placeholder:text-gray-400" placeholder="John" />
                       </div>
                       <div className="space-y-2">
                           <label className="text-sm font-bold text-gray-700">Last Name</label>
-                          <input type="text" className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="Doe" />
+                          <input type="text" className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition placeholder:text-gray-400" placeholder="Doe" />
                       </div>
                   </div>
                   
                   <div className="space-y-2">
                       <label className="text-sm font-bold text-gray-700">Email Address</label>
-                      <input type="email" className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="john@example.com" />
+                      <input type="email" className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition placeholder:text-gray-400" placeholder="john@example.com" />
                   </div>
                   
                   <div className="space-y-2">
 			<label className="text-sm font-bold text-gray-700">Subject</label>
-			<select className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition">
-				<option>General Inquiry</option>
-				<option>Order Support</option>
-				<option>Custom Arrangement</option>
-				<option>Wedding/Event</option>
+			<select defaultValue="" className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition text-gray-400">
+				<option value="" disabled>Select a subject</option>
+				<option className="text-gray-900">General Inquiry</option>
+				<option className="text-gray-900">Order Support</option>
+				<option className="text-gray-900">Custom Arrangement</option>
+				<option className="text-gray-900">Wedding/Event</option>
 			</select>
 		</div>
 
                   <div className="space-y-2">
                       <label className="text-sm font-bold text-gray-700">Message</label>
-                      <textarea rows={5} className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="How can we help you?"></textarea>
+                      <textarea rows={5} className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition placeholder:text-gray-400" placeholder="How can we help you?"></textarea>
                   </div>
 
                   <button className="w-full bg-primary text-white font-bold py-4 rounded-lg hover:bg-primary-dark transition shadow-lg hover:shadow-xl">
