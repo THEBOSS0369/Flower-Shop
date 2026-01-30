@@ -35,12 +35,12 @@ export default function Navbar() {
                 Search
               </span>
             </Link>
-            <button className="group relative p-2 hover:bg-primary/10 hover:text-primary rounded-full transition hidden md:block">
+            {/* <button className="group relative p-2 hover:bg-primary/10 hover:text-primary rounded-full transition hidden md:block">
               <User className="w-5 h-5" />
               <span className="absolute top-full mt-2 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none shadow-lg">
                 Account
               </span>
-            </button>
+            </button> */}
             <Link href="/cart" className="group relative p-2 hover:bg-primary/10 hover:text-primary rounded-full transition relative">
               <ShoppingBag className="w-5 h-5" />
               {cartCount > 0 && (

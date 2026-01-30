@@ -21,7 +21,7 @@ export default function QualityFeature() {
   
          {/* Text Side - Right */}
          <div className="flex-1 space-y-6 text-center md:text-left">
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-[1.15]">
+            <h2 className="text-4xl md:text-5xl font-serif text-gray-900 leading-[1.15]">
               Always Flower Quality Is Our Priority
             </h2>
             <p className="text-gray-500 leading-relaxed mb-8">

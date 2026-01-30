@@ -22,21 +22,19 @@ export default function Footer() {
 
             {/* Navigation */}
             <nav className="flex flex-wrap gap-8 text-sm font-medium tracking-wide">
-                <Link href="#" className="hover:opacity-80 transition">Home</Link>
-                <Link href="#" className="hover:opacity-80 transition">About</Link>
-                <Link href="#" className="hover:opacity-80 transition">Shop</Link>
-                <Link href="#" className="hover:opacity-80 transition">Blogs</Link>
-                <Link href="#" className="hover:opacity-80 transition">Gallery</Link>
-                <Link href="#" className="hover:opacity-80 transition">Contact Us</Link>
+                <Link href="/" className="hover:opacity-80 transition">Home</Link>
+                <Link href="/about" className="hover:opacity-80 transition">About</Link>
+                <Link href="/shop" className="hover:opacity-80 transition">Shop</Link>
+                <Link href="/contact" className="hover:opacity-80 transition">Contact Us</Link>
             </nav>
 
             {/* Social Icons */}
             <div className="flex gap-6">
                 <Link href="#" className="hover:opacity-80 transition"><Facebook className="w-5 h-5 fill-current" /></Link>
                 <Link href="#" className="hover:opacity-80 transition"><Instagram className="w-5 h-5" /></Link>
-                <Link href="#" className="hover:opacity-80 transition"><Twitter className="w-5 h-5 fill-current" /></Link>
+                {/* <Link href="#" className="hover:opacity-80 transition"><Twitter className="w-5 h-5 fill-current" /></Link>
                 <Link href="#" className="hover:opacity-80 transition"><Linkedin className="w-5 h-5 fill-current" /></Link>
-                <Link href="#" className="hover:opacity-80 transition"><Youtube className="w-5 h-5 fill-current" /></Link>
+                <Link href="#" className="hover:opacity-80 transition"><Youtube className="w-5 h-5 fill-current" /></Link> */}
             </div>
         </div>
 
