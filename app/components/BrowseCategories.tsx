@@ -4,22 +4,22 @@ const categories = [
   { 
       name: "New Arrival", 
       subtitle: "Always new",
-      image: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&q=80&w=300" // Mixed flowers
+      image: "/Ocassion/Ocassion_Flower_1.png"
   },
   { 
       name: "Birthday Gifts", 
       subtitle: "Gift for you",
-      image: "https://images.unsplash.com/photo-1582794543139-8ac92a9ab4d9?auto=format&fit=crop&q=80&w=300" // Tulips
+      image: "/Ocassion/Ocassion_Flower_2.png"
   },
   { 
       name: "Room Flower", 
       subtitle: "Fresh room",
-      image: "https://images.unsplash.com/photo-1596627008709-0d322b7537b8?auto=format&fit=crop&q=80&w=300" // White flowers
+      image: "/Ocassion/Ocassion_FLower_3.png"
   },
   { 
       name: "Bucket Wedding", 
       subtitle: "Wedding bundling",
-      image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=300" // Roses/Wedding
+      image: "/Ocassion/Ocassion_Flower_4.png"
   },
 ];
 
@@ -28,7 +28,7 @@ export default function BrowseCategories() {
     <section className="py-20 px-8 md:px-24 lg:px-32 bg-white">
       <div className="text-center mb-16">
         <h2 className="text-3xl md:text-5xl font-serif font-bold text-gray-800 mb-4">
-          Browse By Occasion & Type
+          Browse By Occasion
         </h2>
         <p className="text-gray-500 max-w-2xl mx-auto">
              Find the perfect bouquet for every special moment in your life.

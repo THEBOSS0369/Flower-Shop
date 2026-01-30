@@ -2,12 +2,12 @@ import Image from "next/image";
 import { ShoppingBasket } from "lucide-react";
 
 const products = [
-  { id: 1, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1588091749005-4c07a97210db?auto=format&fit=crop&q=80&w=400", isSold: false },
-  { id: 2, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1599733589146-243ee7d4d420?auto=format&fit=crop&q=80&w=400", isSold: false },
-  { id: 3, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1563241527-3004b7be0fee?auto=format&fit=crop&q=80&w=400", isSold: true }, // Highlighted cart example
-  { id: 4, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&q=80&w=400", isSold: false },
-  { id: 5, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1550920405-b01ce399435b?auto=format&fit=crop&q=80&w=400", isSold: false },
-  { id: 6, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&q=80&w=400", isSold: true },
+  { id: 1, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://media.istockphoto.com/id/187924242/photo/pink-and-mauve-rose-flower-bouquet-isolated-on-white-shadows.jpg?s=612x612&w=0&k=20&c=8csGdCWegX1DQzo4KAIljx5zJ_kMGS5v2Ye0qZvlvpc=", isSold: false },
+  { id: 2, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1631416877446-d000f355d280?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjA0fHxmbG93ZXIlMjBib3VxdWV0fGVufDB8MHwwfHx8MA%3D%3D", isSold: false },
+  { id: 3, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1617208900022-99e26f29598b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjIyfHxmbG93ZXIlMjBib3VxdWV0fGVufDB8MHwwfHx8MA%3D%3D", isSold: true }, // Highlighted cart example
+  { id: 4, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://media.istockphoto.com/id/155357427/photo/bouquet.webp?a=1&b=1&s=612x612&w=0&k=20&c=ZQQMp32H6tbjIbRtGJohn3nvMCuiuvYCZBdbIks6qKs=", isSold: false },
+  { id: 5, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://images.unsplash.com/photo-1645203456945-5090c1fe42ed?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODF8fHR1bGlwJTIwYm91cXVldHxlbnwwfDB8MHx8fDA%3D", isSold: false },
+  { id: 6, name: "Fresh Room", price: 67.00, oldPrice: 78.00, image: "https://plus.unsplash.com/premium_photo-1676499654686-47fb4412f18a?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTh8fHR1bGlwJTIwYm91cXVldHxlbnwwfDB8MHx8fDA%3D", isSold: true },
 ];
 
 export default function ProductGrid() {
@@ -54,9 +54,8 @@ export default function ProductGrid() {
                 <Image
                     src={product.image}
                     alt={product.name}
-                    width={300}
-                    height={300}
-                    className="object-contain h-full w-auto hover:scale-105 transition duration-500"
+                    fill
+                    className="object-cover object-center hover:scale-105 transition duration-500"
                 />
             </div>
 
