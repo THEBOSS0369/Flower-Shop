@@ -15,7 +15,7 @@ export default function Hero() {
                     </h3>
                     {/* Main Headline - Massive Size */}
                     <div className="relative">
-                        <h1 className="text-[6rem] md:text-[10rem] font-serif font-bold text-primary leading-[0.8] tracking-tight -ml-1">
+                        <h1 className="text-[6rem] md:text-[10rem] font-serif font-bold text-[#793998] leading-[0.8] tracking-tight -ml-1">
                             Flowers
                         </h1>
                     </div>

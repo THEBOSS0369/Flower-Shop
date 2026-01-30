@@ -1,65 +1,78 @@
+import { Facebook, Instagram, Twitter, Linkedin, Youtube, Flower } from "lucide-react";
 import Link from "next/link";
-import { Facebook, Twitter, Instagram, Linkedin, Heart } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-primary text-white pt-20 pb-10 px-4 md:px-12">
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-16">
-        {/* Brand */}
-        <div className="lg:col-span-2">
-            <div className="w-10 h-10 bg-white rounded-br-2xl rounded-tl-2xl flex items-center justify-center text-primary font-serif font-bold text-2xl mb-6">
-                N
-            </div>
-            <p className="text-white/80 max-w-sm mb-8 leading-relaxed">
-                We deliver fresh, hand-picked flowers directly to your doorstep. 
-                Spreading happiness, one bouquet at a time.
-            </p>
-            <div className="flex gap-4">
-                <a href="#" className="p-2 bg-white/10 rounded-full hover:bg-white/20 transition"><Facebook className="w-5 h-5" /></a>
-                <a href="#" className="p-2 bg-white/10 rounded-full hover:bg-white/20 transition"><Twitter className="w-5 h-5" /></a>
-                <a href="#" className="p-2 bg-white/10 rounded-full hover:bg-white/20 transition"><Instagram className="w-5 h-5" /></a>
-                <a href="#" className="p-2 bg-white/10 rounded-full hover:bg-white/20 transition"><Linkedin className="w-5 h-5" /></a>
-            </div>
-        </div>
+    <footer className="bg-[#5E317F] text-white pt-20 pb-8 px-8 md:px-24 lg:px-32 font-sans relative overflow-hidden">
+      
+      {/* Background decoration (subtle approximation of the circles/leaves if needed, or keeping it clean as per color request) 
+          To exactly match the image background graphic would require an SVG asset, 
+          but for now we focus on the color #5E317F and layout. 
+      */}
 
-        {/* Links */}
-        <div>
-            <h4 className="font-bold text-lg mb-6">Explore</h4>
-            <ul className="space-y-4 text-white/80">
-                <li><Link href="#" className="hover:text-white transition">Home</Link></li>
-                <li><Link href="#" className="hover:text-white transition">About Us</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Services</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Blog</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Contact</Link></li>
-            </ul>
-        </div>
+      <div className="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between gap-16 relative z-10">
         
-        <div>
-            <h4 className="font-bold text-lg mb-6">Shop</h4>
-            <ul className="space-y-4 text-white/80">
-                <li><Link href="#" className="hover:text-white transition">All Flowers</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Occasions</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Plants</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Sale</Link></li>
-            </ul>
+        {/* Left Side: Logo, Nav, Socials */}
+        <div className="flex flex-col gap-10">
+            {/* Logo */}
+            <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
+                 {/* Placeholder for the specific logo shape in image, using a generic flower for now */}
+                 <Flower className="w-10 h-10 text-primary fill-current" />
+            </div>
+
+            {/* Navigation */}
+            <nav className="flex flex-wrap gap-8 text-sm font-medium tracking-wide">
+                <Link href="#" className="hover:opacity-80 transition">Home</Link>
+                <Link href="#" className="hover:opacity-80 transition">About</Link>
+                <Link href="#" className="hover:opacity-80 transition">Shop</Link>
+                <Link href="#" className="hover:opacity-80 transition">Blogs</Link>
+                <Link href="#" className="hover:opacity-80 transition">Gallery</Link>
+                <Link href="#" className="hover:opacity-80 transition">Contact Us</Link>
+            </nav>
+
+            {/* Social Icons */}
+            <div className="flex gap-6">
+                <Link href="#" className="hover:opacity-80 transition"><Facebook className="w-5 h-5 fill-current" /></Link>
+                <Link href="#" className="hover:opacity-80 transition"><Instagram className="w-5 h-5" /></Link>
+                <Link href="#" className="hover:opacity-80 transition"><Twitter className="w-5 h-5 fill-current" /></Link>
+                <Link href="#" className="hover:opacity-80 transition"><Linkedin className="w-5 h-5 fill-current" /></Link>
+                <Link href="#" className="hover:opacity-80 transition"><Youtube className="w-5 h-5 fill-current" /></Link>
+            </div>
         </div>
 
-         <div>
-            <h4 className="font-bold text-lg mb-6">Help</h4>
-            <ul className="space-y-4 text-white/80">
-                <li><Link href="#" className="hover:text-white transition">Customer Service</Link></li>
-                <li><Link href="#" className="hover:text-white transition">FAQ</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Terms & Conditions</Link></li>
-                <li><Link href="#" className="hover:text-white transition">Privacy Policy</Link></li>
-            </ul>
+        {/* Right Side: Subscribe */}
+        <div className="flex flex-col gap-4 max-w-md w-full">
+            <h4 className="font-bold text-lg">Subscribe</h4>
+            <div className="flex flex-col sm:flex-row gap-4">
+                <input 
+                    type="email" 
+                    placeholder="Enter your email" 
+                    className="flex-1 bg-transparent border border-white/30 rounded-lg px-4 py-3 placeholder-white/50 focus:outline-none focus:border-white transition"
+                />
+                <button className="bg-white text-primary font-bold px-8 py-3 rounded-lg hover:bg-gray-100 transition uppercase text-sm tracking-wider">
+                    Subscribe
+                </button>
+            </div>
+            <p className="text-white/60 text-xs">
+                By Subscribing You Agree To With Our Privacy Policy
+            </p>
         </div>
+
       </div>
 
-      <div className="border-t border-white/20 pt-8 flex flex-col md:flex-row items-center justify-between text-white/60 text-sm">
-        <p>&copy; 2024 Flower Shop. All rights reserved.</p>
-        <p className="flex items-center gap-1 mt-2 md:mt-0">
-            Made with <Heart className="w-4 h-4 fill-secondary text-secondary" /> by Antigravity
-        </p>
+      {/* Divider */}
+      <div className="w-full h-px bg-white/20 my-12 relative z-10"></div>
+
+      {/* Bottom Footer */}
+      <div className="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-white/80 relative z-10">
+          <div className="flex gap-6 underline decoration-transparent hover:decoration-white/80 transition-all">
+              <Link href="#" className="hover:text-white">Privacy Policy</Link>
+              <Link href="#" className="hover:text-white">Terms Of Service</Link>
+              <Link href="#" className="hover:text-white">Cookies Settings</Link>
+          </div>
+          <div>
+              © 2025 Copyright. All Rights Reserved.
+          </div>
       </div>
     </footer>
   );

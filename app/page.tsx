@@ -2,7 +2,6 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import BrowseCategories from "./components/BrowseCategories";
 import ProductGrid from "./components/ProductGrid";
-import Newsletter from "./components/Newsletter";
 import QualityFeature from "./components/QualityFeature";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Testimonials from "./components/Testimonials";
@@ -16,7 +15,6 @@ export default function Home() {
       <Hero />
       <BrowseCategories />
       <ProductGrid />
-      <Newsletter />
       <QualityFeature />
       <WhyChooseUs />
       <Testimonials />
