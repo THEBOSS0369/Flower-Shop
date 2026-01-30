@@ -3,9 +3,11 @@
 import { Search, ShoppingBag, User, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
+import { useCart } from "../context/CartContext";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const { cartCount } = useCart();
 
   return (
     <nav className="w-full py-6 px-4 md:px-12 bg-white/80 backdrop-blur-md sticky top-0 z-50">
@@ -27,16 +29,29 @@ export default function Navbar() {
 
           {/* Action Icons & Mobile Menu Toggle */}
           <div className="flex items-center gap-4 text-gray-600">
-            <button className="p-2 hover:bg-gray-100 rounded-full transition hidden md:block">
+            <Link href="/shop" className="group relative p-2 hover:bg-primary/10 hover:text-primary rounded-full transition hidden md:block">
               <Search className="w-5 h-5" />
-            </button>
-            <button className="p-2 hover:bg-gray-100 rounded-full transition hidden md:block">
+              <span className="absolute top-full mt-2 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none shadow-lg">
+                Search
+              </span>
+            </Link>
+            {/* <button className="group relative p-2 hover:bg-primary/10 hover:text-primary rounded-full transition hidden md:block">
               <User className="w-5 h-5" />
-            </button>
-            <button className="p-2 hover:bg-gray-100 rounded-full transition relative">
+              <span className="absolute top-full mt-2 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none shadow-lg">
+                Account
+              </span>
+            </button> */}
+            <Link href="/cart" className="group relative p-2 hover:bg-primary/10 hover:text-primary rounded-full transition relative">
               <ShoppingBag className="w-5 h-5" />
-              <span className="absolute top-1 right-1 w-2 h-2 bg-secondary rounded-full"></span>
-            </button>
+              {cartCount > 0 && (
+                  <span className="absolute top-1 right-1 w-4 h-4 bg-secondary text-[10px] text-white flex items-center justify-center rounded-full font-bold">
+                    {cartCount}
+                  </span>
+              )}
+              <span className="absolute top-full mt-2 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none shadow-lg">
+                Cart ({cartCount})
+              </span>
+            </Link>
             
             {/* Hamburger Icon */}
             <button 
@@ -62,6 +77,9 @@ export default function Navbar() {
                  </Link>
                  <Link href="#" className="flex items-center gap-2 hover:text-primary transition">
                      <User className="w-4 h-4" /> Account
+                 </Link>
+                 <Link href="/cart" className="flex items-center gap-2 hover:text-primary transition" onClick={() => setIsOpen(false)}>
+                     <ShoppingBag className="w-4 h-4" /> Cart ({cartCount})
                  </Link>
              </div>
           </div>

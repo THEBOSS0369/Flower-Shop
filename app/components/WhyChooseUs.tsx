@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export default function WhyChooseUs() {
   return (
@@ -8,7 +9,7 @@ export default function WhyChooseUs() {
           
           {/* Text Side - Left */}
           <div className="flex-1 space-y-6 text-center md:text-left">
-             <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-[1.15]">
+             <h2 className="text-4xl md:text-5xl font-serif text-gray-900 leading-[1.15]">
                Why Choose Us For Your Flowers?
              </h2>
              <p className="text-gray-500 leading-relaxed mb-8">
@@ -16,9 +17,9 @@ export default function WhyChooseUs() {
             Our expert florists handcraft each bouquet with passion and precision, guaranteeing 
             that your gesture of love arrives fresh and beautiful, every single time.
           </p>
-             <a href="#" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
+             <Link href="/about" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
                Learn More <ArrowRight className="w-4 h-4" />
-             </a>
+             </Link>
           </div>
  
           {/* Image Side - Right */}

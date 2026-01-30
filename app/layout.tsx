@@ -1,21 +1,20 @@
 import type { Metadata } from "next";
-import { Playfair_Display, DM_Sans } from "next/font/google"; // Changed Lato to DM Sans
+import { Cormorant_Garamond } from "next/font/google"; // Changed to Cormorant Garamond
 import "./globals.css";
+import { CartProvider } from "./context/CartContext";
 
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
+const cormorant = Cormorant_Garamond({
+  variable: "--font-cormorant",
   subsets: ["latin"],
-});
-
-const dmSans = DM_Sans({ // Changed variable name
-  variable: "--font-dm-sans", // Changed variable string
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Curated Blooms | Crafted Happiness",
-  description: "Fresh flowers delivered with love.",
+  title: "Flowers & Co. | Fresh Blooms Delivered",
+  description: "Handcrafted bouquets for every occasion, delivered fresh daily.",
+  icons: {
+    icon: "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>",
+  },
 };
 
 export default function RootLayout({
@@ -26,9 +25,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${playfair.variable} ${dmSans.variable} antialiased font-sans`} // usage
+        className={`${cormorant.variable} antialiased font-serif`}
       >
-        {children}
+        <CartProvider>{children}</CartProvider>
       </body>
     </html>
   );

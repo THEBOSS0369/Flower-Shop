@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight, Truck, Award, Clock, Headphones } from "lucide-react";
 import Image from "next/image";
 
@@ -26,12 +27,12 @@ export default function Hero() {
                     </p>
                     
                     <div className="flex gap-4 mt-8 justify-center md:justify-start">
-                        <button className="px-8 md:px-10 py-3 md:py-4 bg-black text-white rounded-xl hover:bg-gray-800 transition font-bold uppercase text-xs md:text-sm tracking-wider shadow-lg">
+                        <Link href="/shop" className="px-8 md:px-10 py-3 md:py-4 bg-black text-white rounded-xl hover:bg-gray-800 transition font-bold uppercase text-xs md:text-sm tracking-wider shadow-lg">
                             Order Now
-                        </button>
-                        <button className="px-8 md:px-10 py-3 md:py-4 bg-white border-2 border-gray-200 text-black rounded-xl hover:border-black transition font-bold uppercase text-xs md:text-sm tracking-wider">
+                        </Link>
+                        <Link href="/about" className="px-8 md:px-10 py-3 md:py-4 bg-white border-2 border-gray-200 text-black rounded-xl hover:border-black transition font-bold uppercase text-xs md:text-sm tracking-wider">
                             Learn More
-                        </button>
+                        </Link>
                     </div>
                 </div>
 

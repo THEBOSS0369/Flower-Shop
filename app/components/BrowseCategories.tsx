@@ -27,7 +27,7 @@ export default function BrowseCategories() {
   return (
     <section className="py-20 px-8 md:px-24 lg:px-32 bg-white">
       <div className="text-center mb-16">
-        <h2 className="text-3xl md:text-5xl font-serif font-bold text-gray-800 mb-4">
+        <h2 className="text-3xl md:text-5xl font-serif text-gray-800 mb-4">
           Browse By Occasion
         </h2>
         <p className="text-gray-500 max-w-2xl mx-auto">

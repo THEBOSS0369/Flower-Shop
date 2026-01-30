@@ -15,28 +15,27 @@ export default function Footer() {
         {/* Left Side: Logo, Nav, Socials */}
         <div className="flex flex-col gap-10">
             {/* Logo */}
-            <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
-                 {/* Placeholder for the specific logo shape in image, using a generic flower for now */}
-                 <Flower className="w-10 h-10 text-primary fill-current" />
+            <div className="flex items-center gap-2">
+                 <div className="w-16 h-16 bg-white rounded-br-[2rem] rounded-tl-[2rem] flex items-center justify-center text-primary font-serif font-bold text-4xl shadow-md">
+                   N
+                 </div>
             </div>
 
             {/* Navigation */}
             <nav className="flex flex-wrap gap-8 text-sm font-medium tracking-wide">
-                <Link href="#" className="hover:opacity-80 transition">Home</Link>
-                <Link href="#" className="hover:opacity-80 transition">About</Link>
-                <Link href="#" className="hover:opacity-80 transition">Shop</Link>
-                <Link href="#" className="hover:opacity-80 transition">Blogs</Link>
-                <Link href="#" className="hover:opacity-80 transition">Gallery</Link>
-                <Link href="#" className="hover:opacity-80 transition">Contact Us</Link>
+                <Link href="/" className="hover:opacity-80 transition">Home</Link>
+                <Link href="/about" className="hover:opacity-80 transition">About</Link>
+                <Link href="/shop" className="hover:opacity-80 transition">Shop</Link>
+                <Link href="/contact" className="hover:opacity-80 transition">Contact Us</Link>
             </nav>
 
             {/* Social Icons */}
             <div className="flex gap-6">
                 <Link href="#" className="hover:opacity-80 transition"><Facebook className="w-5 h-5 fill-current" /></Link>
                 <Link href="#" className="hover:opacity-80 transition"><Instagram className="w-5 h-5" /></Link>
-                <Link href="#" className="hover:opacity-80 transition"><Twitter className="w-5 h-5 fill-current" /></Link>
+                {/* <Link href="#" className="hover:opacity-80 transition"><Twitter className="w-5 h-5 fill-current" /></Link>
                 <Link href="#" className="hover:opacity-80 transition"><Linkedin className="w-5 h-5 fill-current" /></Link>
-                <Link href="#" className="hover:opacity-80 transition"><Youtube className="w-5 h-5 fill-current" /></Link>
+                <Link href="#" className="hover:opacity-80 transition"><Youtube className="w-5 h-5 fill-current" /></Link> */}
             </div>
         </div>
 

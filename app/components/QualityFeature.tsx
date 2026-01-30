@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export default function QualityFeature() {
   return (
@@ -20,7 +21,7 @@ export default function QualityFeature() {
   
          {/* Text Side - Right */}
          <div className="flex-1 space-y-6 text-center md:text-left">
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-[1.15]">
+            <h2 className="text-4xl md:text-5xl font-serif text-gray-900 leading-[1.15]">
               Always Flower Quality Is Our Priority
             </h2>
             <p className="text-gray-500 leading-relaxed mb-8">
@@ -29,9 +30,9 @@ export default function QualityFeature() {
             that your bouquet remains a centerpice of joy for days longer than the rest.
           </p>
             
-            <a href="#" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
+            <Link href="/about" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
               Learn More <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
          </div>
       </div>
     </section>
