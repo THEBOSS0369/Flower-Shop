@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export default function QualityFeature() {
   return (
@@ -29,9 +30,9 @@ export default function QualityFeature() {
             that your bouquet remains a centerpice of joy for days longer than the rest.
           </p>
             
-            <a href="#" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
+            <Link href="/about" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm border-b-2 border-primary pb-0.5 hover:text-primary-dark transition mt-2">
               Learn More <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
          </div>
       </div>
     </section>
