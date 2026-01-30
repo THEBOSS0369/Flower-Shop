@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCart } from "../context/CartContext";
 import { ShoppingBasket } from "lucide-react";
+import Link from "next/link";
 
 // Expanded product list for better demo
 const products = [
@@ -72,7 +73,7 @@ export default function ProductGrid() {
     };
 
   return (
-    <section className="py-20 px-8 md:px-24 lg:px-32 max-w-[1440px] mx-auto">
+    <section className="py-20 px-8 md:px-20 lg:px-32 max-w-[1440px] mx-auto">
         <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-serif text-gray-900 mb-4">Our Best Sellers</h2>
             <p className="text-gray-500 max-w-xl mx-auto">Handpicked favorites that bring joy to every occasion.</p>
@@ -80,38 +81,37 @@ export default function ProductGrid() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {products.map((product) => (
-                <div key={product.id} className="group cursor-pointer">
-                    <div className="relative h-[350px] w-full bg-gray-100 rounded-2xl overflow-hidden mb-4 shadow-sm group-hover:shadow-md transition">
-                        <Image 
-                            src={product.image} 
+                <div key={product.id} className="bg-white rounded-[20px] border border-gray-100 p-4 transition-all duration-300 hover:shadow-lg group">
+                    <Link href="/shop" className="block relative h-[280px] w-full rounded-2xl overflow-hidden mb-4 bg-gray-50 flex items-center justify-center">
+                        <Image
+                            src={product.image}
                             alt={product.name}
                             fill
-                            className="object-cover group-hover:scale-105 transition duration-500"
+                            className="object-cover object-center hover:scale-105 transition duration-500"
                         />
-                        <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-primary shadow-sm">
-                            {product.category}
+                         {product.isSold && (
+                             <div className="absolute top-4 right-4 bg-primary text-white text-xs px-2 py-1 rounded">
+                                 Best Seller
+                             </div>
+                         )}
+                    </Link>
+
+                    <div className="flex items-end justify-between px-1 pb-2">
+                    <Link href="/shop">
+                        <p className="text-xs text-gray-400 mb-1">{product.category}</p>
+                        <h3 className="font-serif text-xl text-gray-900 mb-1">{product.name}</h3>
+                        <div className="flex items-center gap-2">
+                            <span className="text-gray-900 font-bold font-sans">${product.price.toFixed(2)}</span>
+                            <span className="text-gray-400 text-sm line-through font-sans">${product.oldPrice.toFixed(2)}</span>
                         </div>
-                        
-                        {/* Add to Cart Overlay */}
-                        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
-                            <button 
-                                onClick={(e) => {
-                                    handleAddToCart(e, product);
-                                }}
-                                className="bg-white text-black font-bold py-3 px-8 rounded-full transform translate-y-4 group-hover:translate-y-0 transition duration-300 hover:bg-primary hover:text-white shadow-xl flex items-center gap-2"
-                            >
-                                <ShoppingBasket className="w-5 h-5" />
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
+                    </Link>
                     
-                    <div className="space-y-1">
-                        <h3 className="font-serif text-xl font-bold text-gray-900">{product.name}</h3>
-                        <div className="flex items-center gap-3">
-                             <span className="font-serif font-bold text-lg text-primary">${product.price}</span>
-                             <span className="font-serif text-gray-400 line-through text-sm">${product.oldPrice}</span>
-                        </div>
+                    <button 
+                        onClick={(e) => handleAddToCart(e, product)}
+                        className="w-10 h-10 rounded-full flex items-center justify-center transition border bg-white border-gray-200 text-gray-400 hover:border-primary hover:text-primary hover:bg-primary/5 cursor-pointer z-20 relative"
+                    >
+                        <ShoppingBasket className="w-5 h-5" />
+                    </button>
                     </div>
                 </div>
             ))}

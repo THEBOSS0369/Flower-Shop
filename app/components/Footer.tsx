@@ -15,9 +15,10 @@ export default function Footer() {
         {/* Left Side: Logo, Nav, Socials */}
         <div className="flex flex-col gap-10">
             {/* Logo */}
-            <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center">
-                 {/* Placeholder for the specific logo shape in image, using a generic flower for now */}
-                 <Flower className="w-10 h-10 text-primary fill-current" />
+            <div className="flex items-center gap-2">
+                 <div className="w-16 h-16 bg-white rounded-br-[2rem] rounded-tl-[2rem] flex items-center justify-center text-primary font-serif font-bold text-4xl shadow-md">
+                   N
+                 </div>
             </div>
 
             {/* Navigation */}
