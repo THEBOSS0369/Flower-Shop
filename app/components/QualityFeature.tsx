@@ -10,7 +10,7 @@ export default function QualityFeature() {
          <div className="flex-1 relative w-full flex justify-center md:justify-end">
              <div className="relative w-[80%] aspect-square">
                  <Image 
-                    src="https://media.istockphoto.com/id/155389476/photo/peony-flowers-bouquet.jpg?s=1024x1024&w=is&k=20&c=O2Csno7brkFGF41AyvBNX1s0ngvxJbgRreWjttphFiw=" // Peony bouquet
+                    src="https://media.istockphoto.com/id/182837426/photo/multi-flower-wedding-bouqet-lying-on-side-with-isolated-background.jpg?s=612x612&w=0&k=20&c=atpHESdMRzPm1MV2cW6P5RuI0sA3xZJJYqbY8gdKNUM=" // Peony bouquet
                     alt="Bucket of fresh purple flowers"
                     fill
                     className="object-contain"
