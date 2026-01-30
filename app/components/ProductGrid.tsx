@@ -65,11 +65,11 @@ const products = [
 export default function ProductGrid() {
   const { addToCart } = useCart();
 
-  const handleAddToCart = (product: any) => {
-      addToCart(product);
-      // Simple visual feedback
-      alert(`Added ${product.name} to cart! 🌸`);
-  };
+    const handleAddToCart = (e: React.MouseEvent, product: any) => {
+        e.preventDefault(); // Prevent accidental navigation if we wrap in Link later
+        addToCart(product);
+        // alert removed, handled by context toast
+    };
 
   return (
     <section className="py-20 px-8 md:px-24 lg:px-32 max-w-[1440px] mx-auto">
@@ -96,8 +96,7 @@ export default function ProductGrid() {
                         <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
                             <button 
                                 onClick={(e) => {
-                                    e.stopPropagation();
-                                    handleAddToCart(product);
+                                    handleAddToCart(e, product);
                                 }}
                                 className="bg-white text-black font-bold py-3 px-8 rounded-full transform translate-y-4 group-hover:translate-y-0 transition duration-300 hover:bg-primary hover:text-white shadow-xl flex items-center gap-2"
                             >

@@ -28,7 +28,7 @@ export default function Shop() {
       e.preventDefault();
       e.stopPropagation();
       addToCart(product);
-      alert(`Added ${product.name} to cart! 🌸`);
+      // alert removed, handled by context toast
   };
 
   const filteredProducts = useMemo(() => {

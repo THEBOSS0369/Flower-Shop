@@ -8,7 +8,7 @@ import Link from "next/link";
 import { useState } from "react";
 
 export default function CartPage() {
-  const { cartItems, removeFromCart, cartTotal, clearCart } = useCart();
+  const { cart, removeFromCart, cartTotal, clearCart } = useCart();
   const [isCheckout, setIsCheckout] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
 
@@ -49,7 +49,7 @@ export default function CartPage() {
       <div className="max-w-[1440px] mx-auto px-8 md:px-24 lg:px-32 py-12">
         <h1 className="text-4xl font-serif text-gray-900 mb-12">Your Cart</h1>
         
-        {cartItems.length === 0 ? (
+        {cart.length === 0 ? (
             <div className="text-center py-20 bg-gray-50 rounded-3xl">
                 <p className="text-gray-500 mb-6 text-xl">Your cart is currently empty.</p>
                 <Link href="/shop" className="inline-flex items-center gap-2 text-primary font-bold hover:underline">
@@ -61,7 +61,7 @@ export default function CartPage() {
                 
                 {/* Cart Items List */}
                 <div className="flex-1 space-y-6">
-                    {cartItems.map((item) => (
+                    {cart.map((item) => (
                         <div key={item.id} className="flex gap-6 p-4 border border-gray-100 rounded-2xl hover:shadow-sm transition bg-white items-center">
                              <div className="w-24 h-24 bg-gray-100 rounded-xl relative overflow-hidden shrink-0">
                                  {/* Assuming item.image is available, using placeholder if generic object */}
