@@ -27,7 +27,10 @@ export default function RootLayout({
       <body
         className={`${cormorant.variable} antialiased font-serif`}
       >
-        <CartProvider>{children}</CartProvider>
+        <CartProvider>
+          {children}
+        </CartProvider>
+        <script src="/widget.js" defer></script>
       </body>
     </html>
   );
