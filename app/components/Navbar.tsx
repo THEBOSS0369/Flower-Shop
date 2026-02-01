@@ -13,11 +13,11 @@ export default function Navbar() {
     <nav className="w-full py-6 px-4 md:px-12 bg-white/80 backdrop-blur-md sticky top-0 z-50">
       <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-2">
             <div className="w-8 h-8 bg-primary rounded-br-2xl rounded-tl-2xl flex items-center justify-center text-white font-serif font-bold text-xl">
               N
             </div>
-          </div>
+          </Link>
 
           {/* Desktop Navigation Links */}
           <div className="hidden md:flex items-center gap-8 font-sans text-sm font-medium text-gray-600">

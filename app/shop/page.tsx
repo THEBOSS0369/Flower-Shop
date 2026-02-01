@@ -80,7 +80,9 @@ export default function Shop() {
                             onClick={() => setSelectedCategory(cat)}
                             className="flex items-center gap-3 group cursor-pointer"
                         >
-                            <div className={`w-4 h-4 rounded-full border border-gray-300 ${selectedCategory === cat ? "bg-primary border-primary" : "group-hover:border-primary"}`}></div>
+                            <div className={`w-4 h-4 rounded-full border flex items-center justify-center transition-all ${selectedCategory === cat ? "border-primary" : "border-gray-300 group-hover:border-primary"}`}>
+                                {selectedCategory === cat && <div className="w-2.5 h-2.5 bg-primary rounded-full"></div>}
+                            </div>
                             <span className={`${selectedCategory === cat ? "text-primary font-bold" : "text-gray-600 group-hover:text-primary transition"}`}>{cat}</span>
                         </div>
                     ))}

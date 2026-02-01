@@ -11,12 +11,12 @@ export default function Footer() {
         {/* Left Side: Logo, Nav, Socials */}
         <div className="flex flex-col gap-10">
             {/* Logo */}
-            <div className="flex items-center gap-3">
+            <Link href="/" className="flex items-center gap-3">
                  <div className="w-16 h-16 bg-white rounded-br-[2rem] rounded-tl-[2rem] flex items-center justify-center text-primary font-serif font-bold text-4xl shadow-md">
                    N
                  </div>
                  <span className="text-3xl font-serif font-bold tracking-wide">Flowers & Co.</span>
-            </div>
+            </Link>
 
             {/* Navigation */}
             <nav className="flex flex-wrap gap-8 text-sm font-medium tracking-wide">
